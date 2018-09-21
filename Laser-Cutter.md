@@ -1,4 +1,4 @@
-We are have a 12"x20" 50W laser cutter.  There is no vent system ATM, so you'll need to be aware of what materials are usable.
+We have a 12"x20" 50W laser cutter.  There is no vent system ATM, so you'll need to be aware of what materials are usable.
 
 ## Materials
 
