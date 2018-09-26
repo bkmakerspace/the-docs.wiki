@@ -10,5 +10,6 @@ Please contact someone who has used the Laser Cutter for a brief rundown before 
 
 Materials, and the max thickness of each, that can be used are listed below.
 
+* masonite: 1/8"
 * plywood: 1/4"
 * glass: Etching only, either flat or cylindrical (with attachment)
