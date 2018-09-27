@@ -1,4 +1,4 @@
-This server was donated by Blixa Morgan for use by anyone. To get an account on the server, please message Blixa, or another admin, on slack.
+This server was donated by Blixa Morgan for use by anyone. To get an account on the server, please message an admin on slack.
 
 # Basic Info:
 * Hostname: server1
