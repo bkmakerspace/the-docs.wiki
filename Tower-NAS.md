@@ -11,6 +11,8 @@ This server was donated by Blixa Morgan for use by anyone. To get an account on 
 * Services:
   * Cockpit: port 9090
   * Docker
+  * Nginx: port 80 & 443
+    * this will likely be pointed to by an external address.  Stay tuned.
   * CUPS: port 631
 * Key Fingerprints
   * SSH: SHA256:5OoW7Sil0683KssXaC2+ayv8xxvKfcLiUdJAt4wJYz8
