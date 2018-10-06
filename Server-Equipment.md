@@ -3,3 +3,4 @@ Right now we have one functioning server available for member use.  Please check
 ## Servers:
 ### [[Tower NAS]]
 ### [[Compaq]]
+### [[Juniper 2U]]
