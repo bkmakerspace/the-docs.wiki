@@ -3,6 +3,8 @@ This server was donated by Blixa Morgan for use by anyone. To get an account on 
 # Basic Info:
 * Hostname: server1
 * IP: 192.168.0.39
+* CPU: Intel i5-4440 3.10 GHz
+* RAM: 16GB DDR3 1600MHz
 * Drives:
   * Boot: ZFS Mirror
     * 120GB SSD
@@ -20,3 +22,4 @@ This server was donated by Blixa Morgan for use by anyone. To get an account on 
 
 # Admins:
 * Blixa
+* Philip
