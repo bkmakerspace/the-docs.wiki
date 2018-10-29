@@ -7,9 +7,9 @@ This server was donated by Blixa Morgan for use by anyone. To get an account on 
 * RAM: 16GB DDR3 1600MHz
 * Drives:
   * Boot: ZFS Mirror
-    * 120GB SSD
-  * Storage: ZFS
-    * 1TB HDD
+    * 2x 120GB SSD
+  * Storage: ZFS Mirror
+    * 2x 1TB HDD
 * Services:
   * Cockpit: port 9090
   * Docker
