@@ -10,7 +10,7 @@ Makerspace tool inventory app
 ## 4x8 CNC build
 Leader: **Philip Kin**
 
-Currently sourcing parts and design
+Electronics have been purchased and setup is starting. Gantry and rack & pinion kit is currently on backorder (2-3 weeks till ship).
 
 ## Electronic Door Lock
 Leader: **Philip Kin**
