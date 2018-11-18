@@ -12,7 +12,7 @@ Leader: **Philip Kin**
 
 Electronics have been purchased and setup is starting. Gantry and rack & pinion kit is currently on backorder (2-3 weeks till ship).
 
-## Electronic Door Lock
+## [Electronic Door Lock](https://github.com/orgs/bkmakerspace/projects/1)
 Leader: **Philip Kin**
 
 Lock for the front door, which ties with the front door screen and will likely have more integrations in the future.
