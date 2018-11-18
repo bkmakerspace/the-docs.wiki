@@ -12,6 +12,14 @@ Leader: **Philip Kin**
 
 Currently sourcing parts and design
 
+## Electronic Door Lock
+Leader: **Philip Kin**
+
+Lock for the front door, which ties with the front door screen and will likely have more integrations in the future.
+
+Uses [Makey](https://github.com/bkmakerspace/Makey) for datastore/backend.
+[Door lock code](https://github.com/bkmakerspace/bkms-door-code)
+
 # Planned Projects
 ## Electric sitdown scooter
 Leader: **Patrick Forringer**
