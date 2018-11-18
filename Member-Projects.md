@@ -25,3 +25,7 @@ Uses [Makey](https://github.com/bkmakerspace/Makey) for datastore/backend.
 Leader: **Patrick Forringer**
 
 Goal: Make a micro sit-down scooter that is hella fast.
+
+## Hi-Max Ultralight (1030F Max-103)
+
+Goal: Construct a 103 legal ultralight from locally sourced parts. Plans would be sourced from: https://www.teammini-max.com/online-store/aircraft-kits/1030f-max-103/
