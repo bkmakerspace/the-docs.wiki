@@ -6,6 +6,29 @@ Please contact someone who has used the Laser Cutter for a brief rundown before 
 - Philip Kin
 - Blixa Morgan
 
+## Required Software
+
+If you want to do cuts from your own computer, you'll want to install RDWorks version 8. The software can be found at: http://www.thunderlaser.com/download/down/RDWorksV8_thunder.rar
+
+### Software setup
+
+After installing the software, you'll need to do some setup to connect to the laser cutter.
+
+1. Click the "Port Setting" button in the lower right corner
+2. Click the "Add" Button
+3. Fill out the form
+   * Name: Laser
+   * IP: 192.168.0.30
+4. Click "OK"
+5. Check the box next to the new device.
+6. Click "Exit"
+
+7. Select the "Config (S)" -> "System Setting" Menu item
+8. Make sure the "Axis Mirror" settings are as follows:
+   * "Axis X Mirror": Unchecked
+   * "Axis Y Mirror": Checked
+9. Click "Close" 
+
 ## Materials
 
 Materials, and the max thickness of each, that can be used are listed below.
