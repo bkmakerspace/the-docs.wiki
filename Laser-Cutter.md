@@ -23,12 +23,6 @@ After installing the software, you'll need to do some setup to connect to the la
 5. Check the box next to the new device.
 6. Click "Exit"
 
-7. Select the "Config (S)" -> "System Setting" Menu item
-8. Make sure the "Axis Mirror" settings are as follows:
-   * "Axis X Mirror": Unchecked
-   * "Axis Y Mirror": Checked
-9. Click "Close" 
-
 ## Materials
 
 Materials, and the max thickness of each, that can be used are listed below.
