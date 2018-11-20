@@ -30,3 +30,5 @@ Materials, and the max thickness of each, that can be used are listed below.
 * masonite: 1/8"
 * plywood: 1/4"
 * glass: Etching only, either flat or cylindrical (with attachment)
+* HDPE: 3mm
+* PLA: 6mm
