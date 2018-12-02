@@ -7,4 +7,4 @@ You can add any of your wifi devices, using your cellphone is common.
 3. Click the link and approve the device.
 4. Message @makey with **`enable presence`** to activate the feature.
 
-If you would like makey to stop announcing your presence when you enter the space message **@makey** with `disable presence`
+If you would like makey to stop announcing your presence when you enter the space message **@makey** with **`disable presence`**
