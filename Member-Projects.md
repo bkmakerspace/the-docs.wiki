@@ -1,6 +1,6 @@
 List finished and ongoing makerspace projects here!
 
-# Ongoing/Finished Projects
+# Ongoing Projects
 
 ## [Toolhub](https://github.com/bkmakerspace/toolhub/)
 Leader: **Patrick Forringer**
@@ -19,6 +19,14 @@ Lock for the front door, which ties with the front door screen and will likely h
 
 Uses [Makey](https://github.com/bkmakerspace/Makey) for datastore/backend.
 [Door lock code](https://github.com/bkmakerspace/bkms-door-code)
+
+# Finished Projects
+
+## Variable Speed Lathe
+
+14"x40" variable speed wood lathe. Now available for use in the woodworking area.
+
+Pictures to come.
 
 # Planned Projects
 ## Electric sitdown scooter
