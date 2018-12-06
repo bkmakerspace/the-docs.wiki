@@ -32,3 +32,7 @@ Materials, and the max thickness of each, that can be used are listed below.
 * glass: Etching only, either flat or cylindrical (with attachment)
 * HDPE: 3mm
 * PLA: 6mm
+
+## Notes
+
+* If you are using the Z table, be sure not to let the y axis connector rest on the endstop, or you may not get the first few MM of the cut/etch.
