@@ -36,3 +36,9 @@ Materials, and the max thickness of each, that can be used are listed below.
 ## Notes
 
 * If you are using the Z table, be sure not to let the y axis connector rest on the endstop, or you may not get the first few MM of the cut/etch.
+
+## Recommended Settings
+
+| Material    | Cut % Power/Speed | Scan % Power/Speed |
+|-------------|-------------------|--------------------|
+| ¼" plywood birch (actually .2") | 50% / 8mm/sec | 20% / 150mm/sec |
