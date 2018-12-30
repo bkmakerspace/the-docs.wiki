@@ -41,4 +41,4 @@ Materials, and the max thickness of each, that can be used are listed below.
 
 | Material    | Cut % Power/Speed | Scan % Power/Speed |
 |-------------|-------------------|--------------------|
-| ¼" plywood birch (actually .2") | 50% / 8mm/sec | 20% / 150mm/sec |
+| ¼" plywood birch (actually .2") | 60% / 8mm/sec | 20% / 150mm/sec |
