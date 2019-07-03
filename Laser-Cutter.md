@@ -33,25 +33,25 @@ Materials, and the max thickness of each, that can be used are listed below.
 * HDPE: 3mm
 * PLA: 6mm
 
-## Notes
-
-* If you are using the Z table, be sure not to let the y axis connector rest on the endstop, or you may not get the first few MM of the cut/etch.
-
-## Recommended Settings
+### Recommended Settings
 
 | Material    | Cut % Power/Speed | Scan % Power/Speed |
 |-------------|-------------------|--------------------|
 | ¼" plywood birch (actually .2") | 60% / 8mm/sec | 20% / 150mm/sec |
 | 3/8" acrylic | 60% / 10mm/sec | 20% / 160mm/sec |
 
-### Calibration
+#### Calibration
 
 You can use these files to calibrate the cutter with your specific material.
 
-#### [Laser Calibration Template](https://raw.githubusercontent.com/bkmakerspace/the-docs/master/calibration/laser_cutter/calibration_template.dxf)
+##### [Laser Calibration Template](https://raw.githubusercontent.com/bkmakerspace/the-docs/master/calibration/laser_cutter/calibration_template.dxf)
 
 This file will allow you to zero in on the proper cutting and etching power and speeds for your material while use very little material or time. The file consists of an outer square, for cutting, and an inner circle, for etching. Adjust the power and speed for each and cut until you are happy with the results.
 
-#### [Kerf Gauge](https://github.com/bkmakerspace/the-docs/raw/master/calibration/laser_cutter/kerf_gauge.dxf)
+##### [Kerf Gauge](https://github.com/bkmakerspace/the-docs/raw/master/calibration/laser_cutter/kerf_gauge.dxf)
 
 This file will allow you to determine the kerf ("tool width") of the laser with your specific material, as various materials tend to react to the heat on the laser in different ways. Simply load the and cut the file and use the key in the various positions of the gauge to determine the kerf. You can then factor this kerf into your designs to get tighter, more accurate dimensions of your final product. This is VERY useful for press-fit designs.
+
+## Notes
+
+* If you are using the Z table, be sure not to let the y axis connector rest on the endstop, or you may not get the first few MM of the cut/etch.
