@@ -7,11 +7,6 @@ Leader: **Patrick Forringer**
 
 Makerspace tool inventory app
 
-## 4x8 CNC build
-Leader: **Philip Kin**
-
-Electronics have been purchased and setup is starting. Gantry and rack & pinion kit is currently on backorder (2-3 weeks till ship).
-
 ## [Electronic Door Lock](https://github.com/orgs/bkmakerspace/projects/1)
 Leader: **Philip Kin**
 
@@ -20,7 +15,16 @@ Lock for the front door, which ties with the front door screen and will likely h
 Uses [Makey](https://github.com/bkmakerspace/Makey) for datastore/backend.
 [Door lock code](https://github.com/bkmakerspace/bkms-door-code)
 
+## Arcade/VR Cabinet
+
+We've got it playing games, just a few more steps!
+
 # Finished Projects
+
+## 4x10 CNC build
+Leader: **Philip Kin**
+
+Complete and functional! We have used it to build several new projects, as well.
 
 ## Variable Speed Lathe
 
