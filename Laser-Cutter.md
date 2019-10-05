@@ -12,7 +12,7 @@ If you want to do cuts from your own computer, you'll want to install RDWorks ve
 
 ### Software setup
 
-After installing the software, you'll need to do some setup to connect to the laser cutter.
+After installing the software, you'll need to do some setup to connect to the laser cutter.  If you are using Linux, see the extra setup notes at the bottom.
 
 1. Click the "Port Setting" button in the lower right corner
 2. Click the "Add" Button
@@ -55,3 +55,21 @@ This file will allow you to determine the kerf ("tool width") of the laser with 
 ## Notes
 
 * If you are using the Z table, be sure not to let the y axis connector rest on the endstop, or you may not get the first few MM of the cut/etch.
+
+## Linux Install Notes
+
+You will need to have wine and winetricks installed to use RDWorks.  If your on ubuntu, just install both through Package Manager, or by running `sudo apt install wine winetricks`
+
+Once those are installed, you will need to use winetricks to install wincmd
+
+1. Open Winetricks.
+1. Choose "Select the default wineprefix" and click OK.
+1. Choose "Install a Windows DLL or component" and click OK.
+1. Check "cmd - MS cmd.exe" and click OK
+1. Follow the prompts.
+
+When you get back to "What would you like to do to this wineprefix?" is is safe to close out of winetricks.
+
+Now run `wine ./RDWorksV8Setup8.01.35-181106.exe`  This should install RDWorks.  Finish by following the above setup steps as normal.
+
+An additional note when using Linux.  RDWorks does not correctly render scaled objects in the window.  If you are simply importing from Inkscape, this will have no effect on the final cut, but it may look weird when previewing.
