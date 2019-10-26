@@ -1,4 +1,4 @@
-We have a 12"x20" 50W laser cutter.
+We have a 12"x20" (300mmX500mm) 50W laser cutter.
 
 ## Requirements
 
