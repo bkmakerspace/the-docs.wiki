@@ -73,3 +73,12 @@ When you get back to "What would you like to do to this wineprefix?" is is safe 
 Now run `wine ./RDWorksV8Setup8.01.35-181106.exe`  This should install RDWorks.  Finish by following the above setup steps as normal.
 
 An additional note when using Linux.  RDWorks does not correctly render scaled objects in the window.  If you are simply importing from Inkscape, this will have no effect on the final cut, but it may look weird when previewing.
+
+## Troubleshooting
+1. `No Enough extend space` - One of your scan's is to close to an edge, it doesn't give the laser enough room to slow down after a raster pass.
+1. `X Slop over` - A part of the cut extends over the left or right side of the cutting area
+    1. Check the size of your cut?
+    1. Check your origin
+1. `Y Slop over` - A part of the cut extends over the top or bottom of the cutting area
+    1. Check the size of your cut?
+    1. Check your origin
