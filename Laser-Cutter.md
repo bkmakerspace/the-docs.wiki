@@ -39,6 +39,7 @@ Materials, and the max thickness of each, that can be used are listed below.
 |-------------|-------------------|--------------------|
 | ¼" plywood birch (actually .2") | 60% / 8mm/sec | 20% / 150mm/sec |
 | 3/8" acrylic | 60% / 10mm/sec | 20% / 160mm/sec |
+| Adams Readi Board (WIP)| 20% / 25mm/sec (2.5KHZ no laser through) | 20% / 1000mm/sec |
 
 #### Calibration
 
