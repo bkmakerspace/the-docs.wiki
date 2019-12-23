@@ -37,8 +37,9 @@ Materials, and the max thickness of each, that can be used are listed below.
 
 | Material    | Cut % Power/Speed | Scan % Power/Speed |
 |-------------|-------------------|--------------------|
-| ¼" plywood birch (actually .2") | 60% / 8mm/sec | 20% / 150mm/sec |
+| ¼"(actually .2") plywood [birch, oak]  | 60% / 8mm/sec | 20% / 150mm/sec |
 | 3/8" acrylic | 60% / 10mm/sec | 20% / 160mm/sec |
+| 3/15" acrylic | 90% / 4mm/sec | 20% / 160mm/sec |
 | Adams Readi Board (WIP)| 20% / 25mm/sec (2.5KHZ no laser through) | 20% / 1000mm/sec |
 
 #### Calibration
