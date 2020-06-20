@@ -67,7 +67,9 @@ Once those are installed, you will need to use winetricks to install wincmd
 1. Open Winetricks.
 1. Choose "Select the default wineprefix" and click OK.
 1. Choose "Install a Windows DLL or component" and click OK.
-1. Check "cmd - MS cmd.exe" and click OK
+1. Check "cmd - MS cmd.exe"
+1. Check "mfc42" 
+1. Click OK
 1. Follow the prompts.
 
 When you get back to "What would you like to do to this wineprefix?" is is safe to close out of winetricks.
